@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pl.landfeed/landfeed",
+  "title": "LandFeed Poland",
+  "description": "Polish land & parcel data: 38.85M parcels, 96 layers, RCN deeds, MPZP, GPZ. Free nationwide Basic.",
+  "version": "2.1.1",
+  "websiteUrl": "https://landfeed.pl",
+  "repository": {
+    "url": "https://github.com/Landfeed/landfeed-pl-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://landfeed.pl/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.landfeed.pl/mcp"
+    }
+  ]
+}

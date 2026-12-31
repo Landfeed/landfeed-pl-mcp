@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "landfeed": {
+      "type": "http",
+      "url": "https://api.landfeed.pl/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "landfeed-pl",
+  "version": "2.1.1",
+  "description": "Oficjalny serwer MCP LandFeed Polska (38,85 mln działek, 96 warstw, RCN, MPZP/POG, GPZ).",
+  "mcpServers": {
+    "landfeed": {
+      "httpUrl": "https://api.landfeed.pl/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

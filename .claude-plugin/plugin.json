@@ -1,0 +1,30 @@
+{
+  "name": "landfeed-pl",
+  "version": "2.1.1",
+  "description": "LandFeed Polska — zdalny serwer MCP (OAuth 2.1, stały plan Free) i Agent Skill dla 38,85 mln działek w Polsce (96 warstw, RCN, MPZP/POG, GPZ).",
+  "author": {
+    "name": "LandFeed",
+    "url": "https://landfeed.pl"
+  },
+  "homepage": "https://landfeed.pl/produkt/api-i-mcp/",
+  "repository": "https://github.com/Landfeed/landfeed-pl-mcp",
+  "license": "MIT",
+  "keywords": [
+    "poland",
+    "real-estate",
+    "land",
+    "dzialka",
+    "egib",
+    "rcn",
+    "mpzp",
+    "gis",
+    "mcp"
+  ],
+  "mcpServers": {
+    "landfeed": {
+      "type": "http",
+      "url": "https://api.landfeed.pl/mcp"
+    }
+  },
+  "skills": "./skills"
+}

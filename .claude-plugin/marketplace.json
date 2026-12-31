@@ -1,0 +1,14 @@
+{
+  "name": "landfeed-pl",
+  "owner": {
+    "name": "LandFeed",
+    "url": "https://landfeed.pl"
+  },
+  "plugins": [
+    {
+      "name": "landfeed-pl",
+      "source": ".",
+      "description": "LandFeed Polska — zdalny serwer MCP (50 działek/dzień Basic za 0 tokenów + 25 tokenów/mies.) i Agent Skill."
+    }
+  ]
+}

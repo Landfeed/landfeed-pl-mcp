@@ -1,0 +1,16 @@
+{
+  "name": "landfeed-pl",
+  "displayName": "LandFeed Polska",
+  "version": "2.1.1",
+  "description": "Oficjalny serwer MCP LandFeed dla działek w Polsce: 38,85 mln działek, 96 warstw, RCN, MPZP/POG, GPZ. Stały plan Free (50 działek/dzień Basic).",
+  "author": {
+    "name": "LandFeed",
+    "url": "https://landfeed.pl"
+  },
+  "homepage": "https://landfeed.pl/produkt/api-i-mcp/",
+  "repository": "https://github.com/Landfeed/landfeed-pl-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "mcpServers": "./mcp.json",
+  "skills": "./skills"
+}
