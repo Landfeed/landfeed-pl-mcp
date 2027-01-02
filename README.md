@@ -1,5 +1,7 @@
 # LandFeed Polska — Zdalny serwer MCP i Agent Skill
 
+> **Unified European Flagship (PL + DE + future EU):** Looking for multi-country MCP + Agent Skills in one install? See [`Landfeed/landfeed-mcp`](https://github.com/Landfeed/landfeed-mcp).
+
 <p align="left">
   <img src="assets/icon.png" alt="LandFeed Polska" width="56" height="56" />
 </p>
@@ -15,7 +17,7 @@ Oficjalny zdalny serwer MCP (Streamable HTTP + OAuth 2.1 PKCE) obejmujący **38,
 - **Official MCP Registry:** `pl.landfeed/landfeed`
 - **Server Card:** `https://api.landfeed.pl/.well-known/mcp/server-card.json`
 - **Stały plan Free (`0 zł/mies.`):** **50 nowych działek/dzień · 300/mies.** w trybie Basic (`parcel_basics`, 0 tokenów, do 50 działek naraz) + **25 tokenów/mies.** + **1 bezpłatna Karta PDF ze znakiem wodnym** + strefa testowa Piaseczno (`1418`).
-- **Dokumentacja:** [docs.landfeed.pl/guides/pl/mcp-setup/](https://docs.landfeed.pl/guides/pl/mcp-setup/) · [Cennik](https://landfeed.pl/cennik/)
+- **Dokumentacja:** [docs.landfeed.pl/guides/pl/mcp-setup/](https://docs.landfeed.pl/guides/pl/mcp-setup) · [Cennik](https://landfeed.pl/cennik/)
 
 ---
 
